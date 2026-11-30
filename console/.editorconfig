@@ -47,6 +47,7 @@ dotnet_diagnostic.IDE0065.severity = warning
 
 dotnet_diagnostic.SA1412.severity = warning
 dotnet_diagnostic.SA1413.severity = none
+dotnet_diagnostic.SA1415.severity = warning
 dotnet_diagnostic.SA1600.severity = none
 dotnet_diagnostic.SA1601.severity = none
 dotnet_diagnostic.SA1633.severity = none
